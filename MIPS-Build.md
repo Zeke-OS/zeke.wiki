@@ -1,7 +1,6 @@
 ### Compile binutils
 
-mkdir /usr/src/binutils
-
+    mkdir /usr/src/binutils
     cd /usr/src/binutils
     chown
     wget http://ftp.gnu.org/gnu/binutils/binutils-2.24.tar.gz
