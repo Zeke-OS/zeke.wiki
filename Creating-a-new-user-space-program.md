@@ -12,6 +12,4 @@ build tree eg. `/bin` and open `Makefile` with your favorite editor.
 
 3. Create a list of source file as a variable named `BINFILENAME-SRC-y`, where `y` can be replaced with `$(configSOMETHING)` if compilation of the binary should be controlled by a Kconfig option.
 
-4. Add the file name of the binary to `manifest` file, if the binary should be included in the rootfs image created with `make rootfs`.
-
 Libc is linked by default and any other needed libraries or linker arguments can be passed by setting `BINFILENAME-LDFLAGS` in the makefile.
