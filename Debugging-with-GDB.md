@@ -1,6 +1,3 @@
-Debugging with GDB
-==================
-
 Add -g to CCFLAGS in genconfig/buildconf.mk.
 
 ### Get PID and TID
