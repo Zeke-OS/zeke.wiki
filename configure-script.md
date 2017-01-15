@@ -19,5 +19,5 @@ Configure script accepts following commands as an argument:
 - `listnewconfig`   List new options
 - `olddefconfig`    Same as silentoldconfig but sets new symbols to their default value
 
-To use defconfig you must set `KBUILD_DEFCONFIG` environmental variable to any of the
+To use defconfig you must set `KBUILD_DEFCONFIG` environment variable to any of the
 filenames seen under `defconfigs` directory.
